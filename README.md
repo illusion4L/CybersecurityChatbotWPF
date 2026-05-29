@@ -1,3 +1,4 @@
+[![.NET Build](https://github.com/illusion4L/CybersecurityChatbotWPF/actions/workflows/dotnet.yml/badge.svg)](https://github.com/illusion4L/CybersecurityChatbotWPF/actions/workflows/dotnet.yml)
 # CybersecurityChatbotWPF
 
 A Windows Presentation Foundation (WPF) desktop application built in C# that provides cybersecurity guidance and assistance through an interactive chatbot interface.
